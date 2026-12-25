@@ -2,7 +2,7 @@
 
 A word-battle game that runs in the browser. Pim the pelican carries letters in his pouch: spell words, fire them at whatever is blocking the mail route, and fight through 8 regions and 32 opponents.
 
-**Play it:** https://YOUR-USERNAME.github.io/word-master/
+**Play it:** (https://edwardwuu.github.io/word-master/)
 
 ## How to play
 
